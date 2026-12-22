@@ -1,0 +1,13 @@
+# SCOPES 2009 (12th SCOPES), held with DATE 2009
+# source: http://dl.acm.org/citation.cfm?id=1543822; http://dl.acm.org/citation.cfm?id=1543823; http://dl.acm.org/citation.cfm?id=1543824; the ACM record (DOI 10.1145/1543820); http://dl.acm.org/citation.cfm?id=1543828; http://dl.acm.org/citation.cfm?id=1543829; http://dl.acm.org/citation.cfm?id=1543830; http://dl.acm.org/citation.cfm?id=1543832; http://dl.acm.org/citation.cfm?id=1543833 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Separate compilation for synchronous programs | Jens Brandt {Jens Brandt Dblpbxjensbrandt}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+Accelerating WCET-driven optimizations by the invariant path paradigm: a case study of loop unswitching | Paul Lokuciejewski {Paul Lokuciejewski Dblpijxcbfi}; Fatih Gedikli {Fatih Gedikli Dblpijxihhi}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Register allocation deconstructed | David Ryan Koes {David Ryan Koes Dblpkxdavidryankoes}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}
+The PROMPT design principles for predictable multi-core architectures | Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+Implementing AUTOSAR scheduling and resource management on an embedded SMT processor | Florian Kluge {Florian Kluge Dblpecxedai}; Chenglong Yu {Chenglong Yu Dblpicxicae}; Jörg Mische {Jörg Mische Dblpaexgff}; Sascha Uhrig {Sascha Uhrig Dblpcaxfffd}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+The canals language and its compiler | Andreas Dahlin {Andreas Dahlin Dblpigxjfdj}; Johan Ersfolk {Johan Ersfolk Dblpjcxbafjf}; Guyfu Yang {Guyfu Yang Dblpeixbbddf}; Haitham Habli {Haitham Habli Dblpcexbafje}; Johan Lilius {Johan Lilius Dblplxjlilius}
+A design flow based on a domain specific language to concurrent development of device drivers and device controller simulation models | Edson B. Lisboa {Edson B. Lisboa Dblpefxbbddf}; Luciano Silva {Luciano Silva Dblpgjxcdab}; Igino Chaves {Igino Chaves Dblpehxbbddf}; Thiago Lima {Thiago Lima Dblpgdxbaaij}; Edna Barros {Edna Barros Dblpeixgade}
+Certifying deadlock-freedom for BIP models | Jan Olaf Blech {Jan Olaf Blech Dblpebxfeac}; Michaël Périn {Michaël Périn Dblpbcxdddc}
+Precise simulation of interrupts using a rollback mechanism | Florian Brandner {Florian Brandner Dblpejxbhae}

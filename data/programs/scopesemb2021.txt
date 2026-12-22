@@ -1,0 +1,11 @@
+# SCOPES 2021 (24th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/3493229) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Efficient Application of Tensor Core Units for Convolving Images | Stefan Groth {Stefan Groth Dblpcebxhehi}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Frank Hannig {Frank Hannig Dblpjexbbed}
+FADE: FaaS-inspired application decomposition and Energy-aware function placement on the Edge | Achilleas Tzenetopoulos {Achilleas Tzenetopoulos Dblpchgxgdai}; Charalampos Marantos {Charalampos Marantos Dblpcaexchig}; Giannos Gavrielides {Giannos Gavrielides Dblpdagxbcfh}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+LoopOpt: Declarative Transformations Made Easy | Lorenzo Chelini {Lorenzo Chelini Dblpccixcech}; Martin Kong {Martin Kong Dblpbdaxggdd}; Tobias Grosser {Tobias Grosser Dblpjbxjcdb}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+How to exploit sparsity in RNNs on event-driven architectures | Jarno Brils {Jarno Brils Dblpdagxbeig}; Luc Waeijen {Luc Waeijen Dblpbdixcebc}; Arash Pourtaherian {Arash Pourtaherian Dblpbecxaaeg}
+Predicting Objectives on a Reduced Search Space of Multiobjective Function Inlining | Kateryna Muts {Kateryna Muts Dblpccaxhfad}; Heiko Falk {Heiko Falk Dblpgfxgdge}
+So Far So Good: Self-Adaptive Dynamic Checkpointing for Intermittent Computation based on Self-Modifying Code | Bahram Yarahmadi {Bahram Yarahmadi Dblpchgxdiae}; Erven Rohou {Erven Rohou Dblpbdxfabj}
+lospre in linear time | Philipp Klaus Krause {Philipp Klaus Krause Dblpdgxhjii}

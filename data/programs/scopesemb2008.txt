@@ -1,0 +1,13 @@
+# SCOPES 2008 (11th SCOPES), held with DATE 2008
+# source: the ACM record (DOI 10.1145/1361096) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Integrated code generation by using fuzzy control system | Xiaoyan Jia {Xiaoyan Jia Dblpfjxbegg}; Jie Guo {Jie Guo Dblphhxchfbyh}; Gerhard P. Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}
+Optimal vs. heuristic integrated code generation for clustered VLIW architectures | Mattias V. Eriksson {Mattias V. Eriksson Dblpejxcdfi}; Oskar Skoog {Oskar Skoog Dblpcfxeadj}; Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}
+WCET-driven, code-size critical procedure cloning | Paul Lokuciejewski {Paul Lokuciejewski Dblpijxcbfi}; Heiko Falk {Heiko Falk Dblpgfxgdge}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}; Henrik Theiling {Henrik Theiling Dblpbcxdbjd}
+Memory footprint reduction for embedded systems | Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Communication between nested loop programs via circular buffers in an embedded multiprocessor system | Tjerk Bijlsma {Tjerk Bijlsma Dblphixdhf}; Marco Bekooij {Marco Bekooij Dblpihxdhid}; Pierre G. Jansen {Pierre G. Jansen Dblpjxpierrgjansen}; Gerard J. M. Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}
+Fast source-level data assignment to dual memory banks | Alastair Colin Murray {Alastair Colin Murray Dblpicxhbi}; Björn Franke {Björn Franke Dblpfgxedeb}
+A new heuristic for SOA problem based on effective tie break function | Hesham S. Ali {Hesham S. Ali Dblpefxdej}; Hatem M. El-Boghdadi {Hatem M. El-Boghdadi Dblpjdxecdj}; Samir I. Shaheen {Samir I. Shaheen Dblpebxdhfd}
+A fully-non-transparent approach to the code location problem | Hugo Venturini {Hugo Venturini Dblpfcxgicd}; Frédéric Riss {Frédéric Riss Dblpfixdjjb}; Jean-Claude Fernandez {Jean-Claude Fernandez Dblpfxjeanclaudefernandez}; Miguel Santana {Miguel Santana Dblpfjxbdhe}
+Fast cycle-approximate instruction set simulation | Björn Franke {Björn Franke Dblpfgxedeb}

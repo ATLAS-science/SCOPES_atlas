@@ -1,0 +1,19 @@
+# SCOPES 2013 (16th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/2463596) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Embedded on-chip reliability: it's a thermal challenge | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+OpenStream: a data-flow approach to solving the von Neumann bottlenecks | Antoniu Pop {Antoniu Pop Dblpgfxibba}
+Cyclo-static DataFlow phases scheduling optimization for buffer sizes minimization | Mohamed Benazouz {Mohamed Benazouz Dblpacxjigb}; Alix Munier Kordon {Alix Munier Kordon Dblpmxalixmunierkordon}
+Dataflow analysis for multiprocessor systems with non-starvation-free schedulers | Joost P. H. M. Hausmans {Joost P. H. M. Hausmans Dblpjjxbaafc}; Maarten Wiggers {Maarten Wiggers Dblpjaxihj}; Stefan J. Geuns {Stefan J. Geuns Dblpjaxbaafb}; Marco Bekooij {Marco Bekooij Dblpihxdhid}
+Optimal placement of bank selection instructions in polynomial time | Philipp Klaus Krause {Philipp Klaus Krause Dblpdgxhjii}
+Solving the simple offset assignment problem as a traveling salesman | Michael Jünger {Michael Jünger Dblpjxmichaeljunger}; Sven Mallach {Sven Mallach Dblpbjxdhjc}
+Designer-in-the-loop recoding of ESL models using static parallel access conflict analysis | Xu Han {Xu Han Dblpbjxdabbyc}; Weiwei Chen {Weiwei Chen Dblpgixjcfyb}; Rainer Dömer {Rainer Dömer Dblpdfxcdfc}
+Reducing startup time of a deterministic virtualizing runtime environment | Martin Däumler {Martin Däumler Dblpfexhifi}; Matthias Werner {Matthias Werner Dblpafxjjgyb}
+Design of safety-critical Java level 1 applications using affine abstract clocks | Adnan Bouakaz {Adnan Bouakaz Dblpfaxjfhi}; Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}
+On the dictionary compression for Java card environment | Massimiliano Zilli {Massimiliano Zilli Dblpbfaxjdfj}; Wolfgang Raschke {Wolfgang Raschke Dblpbcjxjfhi}; Johannes Loinig {Johannes Loinig Dblpecxhjgi}; Reinhold Weiss {Reinhold Weiss Dblpidxgche}; Christian Steger {Christian Steger Dblpfaxecdd}
+NoC simulation in heterogeneous architectures for PGAS programming model | Sascha Roloff {Sascha Roloff Dblpafxbbagb}; Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Jan Heißwolf {Jan Heißwolf Dblpigxbabab}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+GPU-CC: a reconfigurable GPU architecture with communicating cores | Gert-Jan van den Braak {Gert-Jan van den Braak Dblpeaxihef}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Generating hardware specific code at different abstraction levels using Averest | Omair Rafique {Omair Rafique Dblpbebxagcc}; Manuel Gesell {Manuel Gesell Dblphexhdcb}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+Constraint-based code generation | Roberto Castañeda Lozano {Roberto Castañeda Lozano Dblpdixihhj}; Gabriel Hjort Blindell {Gabriel Hjort Blindell Dblpbdbxggae}; Mats Carlsson {Mats Carlsson Dblpcxmcarlsson}; Frej Drejhammar {Frej Drejhammar Dblpbjxefja}; Christian Schulte {Christian Schulte Dblpsxchristianschulte}
+Runtime resource allocation for software pipelines | Janmartin Jahn {Janmartin Jahn Dblpahxjaai}; Sebastian Kobbe {Sebastian Kobbe Dblpedxbadaa}; Santiago Pagani {Santiago Pagani Dblpbccxidgd}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}

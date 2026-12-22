@@ -1,0 +1,11 @@
+# SCOPES 2012 (15th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/2236576) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+CLASSY: a clock analysis system for rapid prototyping of embedded applications on MPSoCs | Xin An {Xin An Dblpgexdbhj}; Sarra Boumedien {Sarra Boumedien Dblpbfbxfejh}; Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}; Éric Rutten {Éric Rutten Dblpjhxbcdg}
+Decoupled inter- and intra-application scheduling for composable and robust embedded MPSoC platforms | Anca Mariana Molnos {Anca Mariana Molnos Dblpfjxdbei}; Ashkan Beyranvand Nejad {Ashkan Beyranvand Nejad Dblpbgxhdfj}; Ba Thang Nguyen {Ba Thang Nguyen Dblpfjxbaejb}; Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}; Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+Exploration of heuristic scheduling algorithms for 3D multicore processors | Thomas Canhao Xu {Thomas Canhao Xu Dblpadxieaf}; Pasi Liljeberg {Pasi Liljeberg Dblpccxgga}; Juha Plosila {Juha Plosila Dblpdhxfidb}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Hardware virtualization-driven software task switching in reconfigurable multi-processor system-on-chip architectures | Alexander Biedermann {Alexander Biedermann Dblpeaxhjbe}; Sorin A. Huss {Sorin A. Huss Dblphxsorinahuss}
+Debugging component-based embedded applications | Kevin Pouget {Kevin Pouget Dblpifxjaic}; Vania Marangozova-Martin {Vania Marangozova-Martin Dblpaexhiah}; Miguel Santana {Miguel Santana Dblpfjxbdhe}; Jean-François Méhaut {Jean-François Méhaut Dblpgdxebdd}
+Fast architecture evaluation of heterogeneous MPSoCs by host-compiled simulation | Sascha Roloff {Sascha Roloff Dblpafxbbagb}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Dynamic method to evaluate code optimization effectiveness | Carlos H. A. Costa {Carlos H. A. Costa Dblpbbhxgbhf}; José E. Moreira {José E. Moreira Dblpbcxbfjd}; Guilherme C. Januario {Guilherme C. Januario Dblpbbhxgbjh}; Paulo S. L. M. Barreto {Paulo S. L. M. Barreto Dblpgcxbiba}

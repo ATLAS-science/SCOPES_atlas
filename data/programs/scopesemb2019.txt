@@ -1,0 +1,18 @@
+# SCOPES 2019 (22nd SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/3323439) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+CIM-SIM: Computation In Memory SIMuIator | Ali BanaGozar {Ali BanaGozar Dblpbjjxihgd}; Kanishkan Vadivel {Kanishkan Vadivel Dblpcagxibfg}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}; Stephan Wong {Stephan Wong Dblpbcxebec}; Muath Abu Lebdeh {Muath Abu Lebdeh Dblpcafxeaji}; Jintao Yu {Jintao Yu Dblpbgexbjjg}; Said Hamdioui {Said Hamdioui Dblphfxejea}
+A New Mapping Methodology for Coarse-Grained Programmable Systolic Architectures | Elias Barbudo {Elias Barbudo Dblpcebxhedb}; Eva Dokládalová {Eva Dokládalová Dblpehxdagg}; Thierry Grandpierre {Thierry Grandpierre Dblphbxfcia}; Laurent George {Laurent George Dblpdaxcbgbyb}
+WCET Analysis meets Virtual Prototyping: Improving Source-Level Timing Annotations | Martin Becker {Martin Becker Dblpcbxddcayb}; Marius Pazaj {Marius Pazaj Dblpcebxheec}; Samarjit Chakraborty {Samarjit Chakraborty Dblpcxsamarjitchakraborty}
+Memory and Parallelism Analysis Using a Platform-Independent Approach | Stefano Corda {Stefano Corda Dblpccixceib}; Gagandeep Singh {Gagandeep Singh Dblpgexdhehyc}; Ahsan Javed Awan {Ahsan Javed Awan Dblpaexijhi}; Roel Jordans {Roel Jordans Dblpfgxjdgb}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Reachability Analysis of Hybrid Automata with Clocked Linear Dynamics | Viktorio S. el Hakim {Viktorio S. el Hakim Dblpcebxhdic}; Marco Jan Gerrit Bekooij {Marco Bekooij Dblpihxdhid}
+Memristors for Programmable Circuits Controlled by Embedded Systems | Philipp Grothe {Philipp Grothe Dblpcebxhedj}; Jan Haase {Jan Haase Dblpihxbcbjyb}
+SYCL Code Generation for Multigrid Methods | Stefan Groth {Stefan Groth Dblpcebxhehi}; Christian Schmitt {Christian Schmitt Dblpghxeffjyd}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Frank Hannig {Frank Hannig Dblpjexbbed}
+Multi-Objective Optimization for the Compiler of Real-Time Systems based on Flower Pollination Algorithm | Shashank Jadhav {Shashank Jadhav Dblpccexhjjc}; Heiko Falk {Heiko Falk Dblpgfxgdge}
+Global optimization of operand transfer fusion in heterogeneous computing | Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}
+Can Flexible Multi-Core Scheduling Help to Execute Machine Learning Algorithms Resource-Efficiently? | Helena Kotthaus {Helena Kotthaus Dblpehxbadaa}; Lea Schönberger {Lea Schönberger Dblpcddxceci}; Andreas Lang {Andreas Lang Dblpiixfehbyc}; Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+On the Analytic Evaluation of Schedules via Max-Plus Algebra for DSE of Multi-Core Architectures | Martín Letras {Martín Letras Dblpbgexjahe}; Joachim Falk {Joachim Falk Dblpcgxbajc}; Tobias Schwarzer {Tobias Schwarzer Dblpbdhxecid}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Compiler-Based Code Compression for Hard Real-Time Systems | Kateryna Muts {Kateryna Muts Dblpccaxhfad}; Arno Luppold {Arno Luppold Dblpbecxijih}; Heiko Falk {Heiko Falk Dblpgfxgdge}
+Favorable Adjustment of Periods for Reduced Hyperperiods in Real-Time Systems | Dominic Oehlert {Dominic Oehlert Dblpbiaxbije}; Arno Luppold {Arno Luppold Dblpbecxijih}; Heiko Falk {Heiko Falk Dblpgfxgdge}
+Towards Efficient Code Generation for Exposed Datapath Architectures | Kanishkan Vadivel {Kanishkan Vadivel Dblpcagxibfg}; Roel Jordans {Roel Jordans Dblpfgxjdgb}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}; Pekka Jääskeläinen {Pekka Jääskeläinen Dblphcxcjdi}; Heikki Kultala {Heikki Kultala Dblpagxheej}

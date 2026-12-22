@@ -1,0 +1,22 @@
+# One row per edition of SCOPES. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	1994	1			Schloss Dagstuhl, Germany	
+2	2002	6	lctes	June 19-21, 2002	Berlin, Germany	https://doi.org/10.1145/513829
+3	2003	7		September 24-26, 2003	Vienna, Austria	https://doi.org/10.1007/b13482
+4	2004	8		September 2-3, 2004	Amsterdam, The Netherlands	https://doi.org/10.1007/b99901
+5	2005	9		September 29 - October 1, 2005	Dallas, TX, USA	https://doi.org/10.1145/1140389
+6	2007	10	date	April 20, 2007	Nice, France	https://doi.org/10.1145/1269843
+7	2008	11	date	March 13-14, 2008	Munich, Germany	
+8	2009	12	date	April 23-24, 2009	Nice, France	https://doi.org/10.1145/1543820
+9	2010	13		June 29-30, 2010	Sankt Goar, Germany	https://doi.org/10.1145/1811212
+10	2011	14		June 27-28, 2011	Sankt Goar, Germany	https://doi.org/10.1145/1988932
+11	2012	15		May 15-16, 2012	Sankt Goar, Germany	https://doi.org/10.1145/2236576
+12	2013	16		June 19-21, 2013	Sankt Goar, Germany	https://doi.org/10.1145/2463596
+13	2014	17		June 10-11, 2014	Sankt Goar, Germany	https://doi.org/10.1145/2609248
+14	2015	18		June 1-3, 2015	Sankt Goar, Germany	https://doi.org/10.1145/2764967
+15	2016	19		May 23-25, 2016	Sankt Goar, Germany	https://doi.org/10.1145/2906363
+16	2017	20		June 12-13, 2017	Sankt Goar, Germany	https://doi.org/10.1145/3078659
+17	2018	21		May 28-30, 2018	Sankt Goar, Germany	https://doi.org/10.1145/3207719
+18	2019	22		May 27-28, 2019	Sankt Goar, Germany	https://doi.org/10.1145/3323439
+19	2020	23		May 25-26, 2020	online (planned in Sankt Goar, Germany)	https://doi.org/10.1145/3378678
+20	2021	24		November 1-2, 2021	Eindhoven, The Netherlands	https://doi.org/10.1145/3493229
