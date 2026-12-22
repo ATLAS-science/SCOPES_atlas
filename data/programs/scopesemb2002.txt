@@ -1,0 +1,31 @@
+# SCOPES 2002 (6th SCOPES), held with LCTES 2002
+# source: the ACM record (DOI 10.1145/513829) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Systems-on-chip needs for embedded software development: an industrial perspective | Philippe Magarshack {Philippe Magarshack Dblpijxcjie}
+Energy-conscious compilation based on voltage scaling | Hendra Saputra {Hendra Saputra Dblpbaxeigi}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Jie S. Hu {Jie S. Hu Dblpbgxdaae}; Chung-Hsing Hsu {Chung-Hsing Hsu Dblpaaxdeeb}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
+Fractional rate dataflow model and efficient code synthesis for multimedia applications | Hyunok Oh {Hyunok Oh Dblpfjxcgab}; Soonhoi Ha {Soonhoi Ha Dblphxsoonhoiha}
+Rapid design space exploration of heterogeneous embedded systems using symbolic search and multi-granular simulation | Sumit Mohanty {Sumit Mohanty Dblpjaxebhd}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}; Sandeep Neema {Sandeep Neema Dblpeixcicf}; James R. Davis {James R. Davis Dblpddxbedd}
+Design space optimization of embedded memory systems via data remapping | Krishna V. Palem {Krishna V. Palem Dblpebxeeei}; Rodric M. Rabbah {Rodric M. Rabbah Dblpihxdje}; Vincent John Mooney {Vincent John Mooney Dblpmxvincentjohnmooneyiii}; Pinar Korkmaz {Pinar Korkmaz Dblphcxebfg}; Kiran Puttaswamy {Kiran Puttaswamy Dblpcbxfcda}
+Footprint and feature management using aspect-oriented programming techniques | Frank Hunleth {Frank Hunleth Dblphixgbaj}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+Generic control flow reconstruction from assembly code | Daniel Kästner {Daniel Kästner Dblpjaxhhb}; Stephan Wilhelm {Stephan Wilhelm Dblpdfxfijh}
+Profile guided selection of ARM and thumb instructions | Arvind Krishnaswamy {Arvind Krishnaswamy Dblphaxejfh}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Standardization approach of ITRON debugging interface specification and evaluation of its adaptability | Takayuki Wakabayashi {Takayuki Wakabayashi Dblpcfxefh}; Hiroaki Takada {Hiroaki Takada Dblpeaxfibb}
+On systematic design of globally consistent executable assertions in embedded software | Arshad Jhumka {Arshad Jhumka Dblpefxeecb}; Martin Hiller {Martin Hiller Dblpfjxehge}; Vilgot Claesson {Vilgot Claesson Dblphbxfbjj}; Neeraj Suri {Neeraj Suri Dblpsxneerajsuri}
+Automatic formal verification for scheduled VLIW code | Xiushan Feng {Xiushan Feng Dblpdexcigf}; Alan J. Hu {Alan J. Hu Dblpabxchbc}
+DSPs: why don't they just go away! | Gerhard P. Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}
+Energy aware compilation for DSPs with SIMD instructions | Markus Lorenz {Markus Lorenz Dblpbexeefe}; Lars Wehmeyer {Lars Wehmeyer Dblpibxdigj}; Thorsten Dräger {Thorsten Dräger Dblpdjxjdi}
+Optimal integrated code generation for clustered VLIW architectures | Christoph W. Keßler {Christoph W. Kessler Dblpkxchristophwkessler}; Andrzej Bednarski {Andrzej Bednarski Dblphexficj}
+Loop fusion for clustered VLIW architectures | Yi Qian {Yi Qian Dblpiexegcf}; Steve Carr {Steve Carr Dblpgexeeai}; Philip H. Sweany {Philip H. Sweany Dblpsxphiliphsweany}
+Compiling with code-size constraints | Mayur Naik {Mayur Naik Dblpjcxghje}; Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+Efficient register and memory assignment for non-orthogonal architectures via graph coloring and MST algorithms | Jeonghun Cho {Jeonghun Cho Dblpgbxehgjyb}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Register allocation for irregular architectures | Bernhard Scholz {Bernhard Scholz Dblpdfxcide}; Erik Eckstein {Erik Eckstein Dblpcbxdffb}
+Inter-task register-allocation for static operating systems | Volker Barthelmann {Volker Barthelmann Dblpdhxeghh}
+VISTA: a system for interactive code improvement | Wankang Zhao {Wankang Zhao Dblpbaxjfg}; Baosheng Cai {Baosheng Cai Dblpbgxggib}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Mark W. Bailey {Mark W. Bailey Dblpbxmarkwbailey}; Robert van Engelen {Robert van Engelen Dblpvxrobertavanengelen}; Xin Yuan {Xin Yuan Dblphixhbdyb}; Jason Hiser {Jason Hiser Dblpiixfabb}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; Douglas L. Jones {Douglas L. Jones Dblpccxcafh}
+Compiler-directed cache polymorphism | Jie S. Hu {Jie S. Hu Dblpbgxdaae}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Hendra Saputra {Hendra Saputra Dblpbaxeigi}; Wei Zhang {Wei Zhang Dblpzxweizhangc}
+Quick piping: a fast, high-level model for describing processor pipelines | Christopher W. Milner {Christopher W. Milner Dblpedxdejd}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+Application specific compiler/architecture codesign: a case study | Oliver Wahlen {Oliver Wahlen Dblpccxfhcc}; Tilman Glökler {Tilman Glökler Dblpbgxhac}; Achim Nohl {Achim Nohl Dblpgixcafh}; Andreas Hoffmann {Andreas Hoffmann Dblpcbxejciyc}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Heinrich Meyr {Heinrich Meyr Dblphcxbjjj}
+When to use a compilation service? | Jeffrey Palm {Jeffrey Palm Dblpdhxfejb}; Han Bok Lee {Han Bok Lee Dblpiixehig}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Proxy compilation of dynamically loaded Java classes with MoJo | Matt Newsome {Matt Newsome Dblpidxddgh}; Des Watson {Des Watson Dblpgexhde}
+Energy-conserving feedback EDF scheduling for embedded systems with real-time constraints | Ajay Dudani {Ajay Dudani Dblpjfxdcha}; Frank Mueller {Frank Mueller Dblpegxcjddyb}; Yifan Zhu {Yifan Zhu Dblpjexbfjd}
+Perfecting preemption threshold scheduling for object-oriented real-time system design: from the perspective of real-time synchronization | Saehwa Kim {Saehwa Kim Dblpeexicd}; Seongsoo Hong {Seongsoo Hong Dblphdxfcie}; Tae-Hyung Kim {Tae-Hyung Kim Dblpcaxgadayd}

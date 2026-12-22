@@ -1,0 +1,290 @@
+edition,year,kind,title,people,session,track,programme
+2,2002,paper,Systems-on-chip needs for embedded software development: an industrial perspective,Philippe Magarshack,,,scopesemb2002.txt
+2,2002,paper,Energy-conscious compilation based on voltage scaling,Hendra Saputra; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Jie S. Hu; Chung-Hsing Hsu; Ulrich Kremer,,,scopesemb2002.txt
+2,2002,paper,Fractional rate dataflow model and efficient code synthesis for multimedia applications,Hyunok Oh; Soonhoi Ha,,,scopesemb2002.txt
+2,2002,paper,Rapid design space exploration of heterogeneous embedded systems using symbolic search and multi-granular simulation,Sumit Mohanty; Viktor K. Prasanna; Sandeep Neema; James R. Davis,,,scopesemb2002.txt
+2,2002,paper,Design space optimization of embedded memory systems via data remapping,Krishna V. Palem; Rodric M. Rabbah; Vincent John Mooney; Pinar Korkmaz; Kiran Puttaswamy,,,scopesemb2002.txt
+2,2002,paper,Footprint and feature management using aspect-oriented programming techniques,Frank Hunleth; Ron Cytron,,,scopesemb2002.txt
+2,2002,paper,Generic control flow reconstruction from assembly code,Daniel Kästner; Stephan Wilhelm,,,scopesemb2002.txt
+2,2002,paper,Profile guided selection of ARM and thumb instructions,Arvind Krishnaswamy; Rajiv Gupta,,,scopesemb2002.txt
+2,2002,paper,Standardization approach of ITRON debugging interface specification and evaluation of its adaptability,Takayuki Wakabayashi; Hiroaki Takada,,,scopesemb2002.txt
+2,2002,paper,On systematic design of globally consistent executable assertions in embedded software,Arshad Jhumka; Martin Hiller; Vilgot Claesson; Neeraj Suri,,,scopesemb2002.txt
+2,2002,paper,Automatic formal verification for scheduled VLIW code,Xiushan Feng; Alan J. Hu,,,scopesemb2002.txt
+2,2002,paper,DSPs: why don't they just go away!,Gerhard P. Fettweis,,,scopesemb2002.txt
+2,2002,paper,Energy aware compilation for DSPs with SIMD instructions,Markus Lorenz; Lars Wehmeyer; Thorsten Dräger,,,scopesemb2002.txt
+2,2002,paper,Optimal integrated code generation for clustered VLIW architectures,Christoph W. Kessler; Andrzej Bednarski,,,scopesemb2002.txt
+2,2002,paper,Loop fusion for clustered VLIW architectures,Yi Qian; Steve Carr; Philip H. Sweany,,,scopesemb2002.txt
+2,2002,paper,Compiling with code-size constraints,Mayur Naik; Jens Palsberg,,,scopesemb2002.txt
+2,2002,paper,Efficient register and memory assignment for non-orthogonal architectures via graph coloring and MST algorithms,Jeonghun Cho; Yunheung Paek; David B. Whalley,,,scopesemb2002.txt
+2,2002,paper,Register allocation for irregular architectures,Bernhard Scholz; Erik Eckstein,,,scopesemb2002.txt
+2,2002,paper,Inter-task register-allocation for static operating systems,Volker Barthelmann,,,scopesemb2002.txt
+2,2002,paper,VISTA: a system for interactive code improvement,Wankang Zhao; Baosheng Cai; David B. Whalley; Mark W. Bailey; Robert van Engelen; Xin Yuan; Jason Hiser; Jack W. Davidson; Kyle A. Gallivan; Douglas L. Jones,,,scopesemb2002.txt
+2,2002,paper,Compiler-directed cache polymorphism,Jie S. Hu; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Hendra Saputra; Wei Zhang,,,scopesemb2002.txt
+2,2002,paper,"Quick piping: a fast, high-level model for describing processor pipelines",Christopher W. Milner; Jack W. Davidson,,,scopesemb2002.txt
+2,2002,paper,Application specific compiler/architecture codesign: a case study,Oliver Wahlen; Tilman Glökler; Achim Nohl; Andreas Hoffmann; Rainer Leupers; Heinrich Meyr,,,scopesemb2002.txt
+2,2002,paper,When to use a compilation service?,Jeffrey Palm; Han Bok Lee; Amer Diwan; J. Eliot B. Moss,,,scopesemb2002.txt
+2,2002,paper,Proxy compilation of dynamically loaded Java classes with MoJo,Matt Newsome; Des Watson,,,scopesemb2002.txt
+2,2002,paper,Energy-conserving feedback EDF scheduling for embedded systems with real-time constraints,Ajay Dudani; Frank Mueller; Yifan Zhu,,,scopesemb2002.txt
+2,2002,paper,Perfecting preemption threshold scheduling for object-oriented real-time system design: from the perspective of real-time synchronization,Saehwa Kim; Seongsoo Hong; Tae-Hyung Kim,,,scopesemb2002.txt
+3,2003,paper,The Transmeta Crusoe: VLIW Embedded in CISC,James C. Dehnert,,,scopesemb2003.txt
+3,2003,paper,Limited Address Range Architecture for Reducing Code Size in Embedded Processors,Qin Zhao; Bart Mesman; Henk Corporaal,,,scopesemb2003.txt
+3,2003,paper,Predicated Instructions for Code Compaction,Warren Cheung; William S. Evans; Jeremy Moses,,,scopesemb2003.txt
+3,2003,paper,Code Generation for a Dual Instruction Set Processor Based on Selective Code Transformation,Sheayun Lee; Jaejin Lee; Sang Lyul Min; Jason Hiser; Jack W. Davidson,,,scopesemb2003.txt
+3,2003,paper,Code Instruction Selection Based on SSA-Graphs,Erik Eckstein; Oliver König; Bernhard Scholz,,,scopesemb2003.txt
+3,2003,paper,A Code Selection Method for SIMD Processors with PACK Instructions,Hiroaki Tanaka; Shinsuke Kobayashi; Yoshinori Takeuchi; Keishi Sakanushi; Masaharu Imai,,,scopesemb2003.txt
+3,2003,paper,Reconstructing Control Flow from Predicated Assembly Code,Björn Decker; Daniel Kästner,,,scopesemb2003.txt
+3,2003,paper,Control Flow Analysis for Recursion Removal,Stefaan Himpe; Francky Catthoor; Geert Deconinck,,,scopesemb2003.txt
+3,2003,paper,An Unfolding-Based Loop Optimization Technique,Litong Song; Krishna M. Kavi; Ron Cytron,,,scopesemb2003.txt
+3,2003,paper,Tailoring Software Pipelining for Effective Exploitation of Zero Overhead Loop Buffer,Gang-Ryung Uh,,,scopesemb2003.txt
+3,2003,paper,Case Studies on Automatic Extraction of Target-Specific Architectural Parameters in Complex Code Generation,Yunheung Paek; Minwook Ahn; Soonho Lee,,,scopesemb2003.txt
+3,2003,paper,Extraction of Efficient Instruction Schedulers from Cycle-True Processor Models,Oliver Wahlen; Manuel Hohenauer; Gunnar Braun; Rainer Leupers; Gerd Ascheid; Heinrich Meyr; Xiaoning Nie,,,scopesemb2003.txt
+3,2003,paper,A Framework for the Design and Validation of Efficient Fail-Safe Fault-Tolerant Programs,Arshad Jhumka; Neeraj Suri; Martin Hiller,,,scopesemb2003.txt
+3,2003,paper,A Case Study on a Component-Based System and Its Configuration,Hiroo Ishikawa; Tatsuo Nakajima,,,scopesemb2003.txt
+3,2003,paper,Composable Code Generation for Model-Based Development,Kirk Schloegel; David Oglesby; Eric Engstrom; Devesh Bhatt,,,scopesemb2003.txt
+3,2003,paper,Code Generation for Packet Header Intrusion Analysis on the IXP1200 Network Processor,Ioannis Charitakis; Dionisios N. Pnevmatikatos; Evangelos P. Markatos; Kostas G. Anagnostakis,,,scopesemb2003.txt
+3,2003,paper,Retargetable Graph-Coloring Register Allocation for Irregular Architectures,Johan Runeson; Sven-Olof Nyström,,,scopesemb2003.txt
+3,2003,paper,Fine-Grain Register Allocation Based on a Global Spill Costs Analysis,Dae-Hwan Kim; Hyuk-Jae Lee,,,scopesemb2003.txt
+3,2003,paper,Unified Instruction Reordering and Algebraic Transformations for Minimum Cost Offset Assignment,V. V. N. S. Sarvani; R. Govindarajan,,,scopesemb2003.txt
+3,2003,paper,Improving Offset Assignment through Simultaneous Variable Coalescing,Desiree Ottoni; Guilherme Ottoni; Guido Araujo; Rainer Leupers,,,scopesemb2003.txt
+3,2003,paper,Transformation of Meta-Information by Abstract Co-interpretation,Raimund Kirner; Peter P. Puschner,,,scopesemb2003.txt
+3,2003,paper,Performance Analysis for Identification of (Sub-)Task-Level Parallelism in Java,Richard Stahl; Robert Pasko; Luc Rijnders; Diederik Verkest; Serge Vernalde; Rudy Lauwereins; Francky Catthoor,,,scopesemb2003.txt
+3,2003,paper,Towards Superinstructions for Java Interpreters,Kevin Casey; David Gregg; M. Anton Ertl; Andrew Nisbet,,,scopesemb2003.txt
+3,2003,paper,Partitioning for DSP Software Synthesis,Ming-Yung Ko; Shuvra S. Bhattacharyya,,,scopesemb2003.txt
+3,2003,paper,Efficient Variable Allocation to Dual Memory Banks of DSPs,Viera Sipková,,,scopesemb2003.txt
+3,2003,paper,Cache Behavior Modeling of Codes with Data-Dependent Conditionals,Diego Andrade; Basilio B. Fraguela; Ramon Doallo,,,scopesemb2003.txt
+3,2003,paper,FICO: A Fast Instruction Cache Optimizer,Marco Garatti,,,scopesemb2003.txt
+4,2004,paper,The New Economics of Embedded Systems,Michael Uhler,,,scopesemb2004.txt
+4,2004,paper,A Framework for Architectural Description of Embedded System,Daniela Cristina Cascini Peixoto; Diógenes Cecilio da Silva Jr.,,,scopesemb2004.txt
+4,2004,paper,Automatically Customising VLIW Architectures with Coarse Grained Application-Specific Functional Units,Diviya Jain; Anshul Kumar; Laura Pozzi; Paolo Ienne,,,scopesemb2004.txt
+4,2004,paper,ASIP Architecture Exploration for Efficient Ipsec Encryption: A Case Study,Hanno Scharwächter; David Kammler; Andreas Wieferink; Manuel Hohenauer; Kingshuk Karuri; Jianjiang Ceng; Rainer Leupers; Gerd Ascheid; Heinrich Meyr,,,scopesemb2004.txt
+4,2004,paper,Compact Procedural Implementation in DSP Software Synthesis Through Recursive Graph Decomposition,Ming-Yung Ko; Praveen K. Murthy; Shuvra S. Bhattacharyya,,,scopesemb2004.txt
+4,2004,paper,An Integer Linear Programming Approach to Classify the Communication in Process Networks,Alexandru Turjan; Bart Kienhuis; Ed F. Deprettere,,,scopesemb2004.txt
+4,2004,paper,Predictable Embedded Multiprocessor System Design,Marco Bekooij; Orlando Moreira; Peter Poplavko; Bart Mesman; Milan Pastrnak; Jef L. van Meerbergen,,,scopesemb2004.txt
+4,2004,paper,Suppression of Redundant Operations in Reverse Compiled Code Using Global Dataflow Analysis,Adrian Johnstone; Elizabeth Scott,,,scopesemb2004.txt
+4,2004,paper,Fast Points-to Analysis for Languages with Structured Types,Michael Jung; Sorin A. Huss,,,scopesemb2004.txt
+4,2004,paper,An Automated C++ Code and Data Partitioning Framework for Data Management of Data-Intensive Applications,Athanasios Milidonis; Grigoris Dimitroulakos; Michalis D. Galanis; George Theodoridis; Constantinos E. Goutis; Francky Catthoor,,,scopesemb2004.txt
+4,2004,paper,Combined Data Partitioning and Loop Nest Splitting for Energy Consumption Minimization,Heiko Falk; Manish Verma,,,scopesemb2004.txt
+4,2004,paper,On the Phase Coupling Problem Between Data Memory Layout Generation and Address Pointer Assignment,Bernhard Wess; Thomas Zeitlhofer,,,scopesemb2004.txt
+4,2004,paper,Dynamic Mapping and Ordering Tasks of Embedded Real-Time Systems on Multiprocessor Platforms,Peng Yang; Francky Catthoor,,,scopesemb2004.txt
+4,2004,paper,Integrated Intra- and Inter-task Cache Analysis for Preemptive Multi-tasking Real-Time Systems,Yudong Tan; Vincent John Mooney,,,scopesemb2004.txt
+4,2004,paper,A Fuzzy Adaptive Algorithm for Fine Grained Cache Paging,Susmit Bagchi; Mads Nygaard,,,scopesemb2004.txt
+4,2004,paper,DSP Code Generation with Optimized Data Word-Length Selection,Daniel Ménard; Olivier Sentieys,,,scopesemb2004.txt
+4,2004,paper,Instruction Selection for Compilers that Target Architectures with Echo Instructions,Philip Brisk; Ani Nahapetian; Majid Sarrafzadeh,,,scopesemb2004.txt
+4,2004,paper,A Flexible Tradeoff Between Code Size and WCET Using a Dual Instruction Set Processor,Sheayun Lee; Jaejin Lee; Chang Yun Park; Sang Lyul Min,,,scopesemb2004.txt
+5,2005,paper,Language Support for Interoperable Messaging in Sensor Networks,Kevin K. Chang; David Gay,,,scopesemb2005.txt
+5,2005,paper,Performance Guarantees by Simulation of Process Networks,Marco Bekooij; Jef L. van Meerbergen; Sonali Parma,,,scopesemb2005.txt
+5,2005,paper,A Real-Time Garbage Collection Framework for Embedded Systems,Wei Fu; Carl Hauser,,,scopesemb2005.txt
+5,2005,paper,A Software-only Compression System for Trading-off Performance and Code Size,Karine Heydemann; François Bodin; Henri-Pierre Charles,,,scopesemb2005.txt
+5,2005,paper,Software Synthesis from the Dataflow Interchange Format,Chia-Jui Hsu; Shuvra S. Bhattacharyya,,,scopesemb2005.txt
+5,2005,paper,Generic Software Pipelining at the Assembly Level,Daniel Kästner; Markus Pister,,,scopesemb2005.txt
+5,2005,paper,The Bit-reversal SDRAM Address Mapping,Jun Shao; Brian T. Davis,,,scopesemb2005.txt
+5,2005,paper,Global Memory Optimisation for Embedded Systems Allowed by Code Duplication,Martin Palkovic; Henk Corporaal; Francky Catthoor,,,scopesemb2005.txt
+5,2005,paper,Combining Compiler and Operating System Support for Energy Efficient I/O on Embedded Platforms,Ripal Nathuji; Balasubramanian Seshasayee; Karsten Schwan,,,scopesemb2005.txt
+5,2005,paper,DSP Address Optimization Using Evolutionary Algorithms,Sean Leventhal; Lin Yuan; Neal K. Bambha; Shuvra S. Bhattacharyya; Gang Qu,,,scopesemb2005.txt
+5,2005,paper,MTP: A Petri Net-Based Framework for the Analysis and Transformation of SystemC Designs,Nick Savoiu,,,scopesemb2005.txt
+5,2005,paper,Power Optimization for the MLCA Using Dynamic Voltage Scaling,Ivan Matosevic; Tarek S. Abdelrahman; Faraydon Karim; Alain Mellan,,,scopesemb2005.txt
+6,2007,paper,Efficient buffer capacity and scheduler setting computation for soft real-time stream processing applications,Marco Bekooij; Maarten Wiggers; Jef L. van Meerbergen,,,scopesemb2007.txt
+6,2007,paper,Modelling run-time arbitration by latency-rate servers in dataflow graphs,Maarten Wiggers; Marco Bekooij; Gerard J. M. Smit,,,scopesemb2007.txt
+6,2007,paper,Automatic partitioning and mapping of stream-based applications onto the Intel IXP Network processor,Sjoerd Meijer; Bart Kienhuis; Johan Walters; David Snuijf,,,scopesemb2007.txt
+6,2007,paper,Optimization of dynamic data structures in multimedia embedded systems using evolutionary computation,David Atienza; Christos Baloukas; Lazaros Papadopoulos; Christophe Poucet; Stylianos Mamagkakis; José Ignacio Hidalgo; Francky Catthoor; Dimitrios Soudris; Juan Lanchares,,,scopesemb2007.txt
+6,2007,paper,Operating system integrated energy aware scratchpad allocation strategies for multiprocess applications,Robert Pyka; Christoph Faßbach; Manish Verma; Heiko Falk; Peter Marwedel,,,scopesemb2007.txt
+6,2007,paper,Systematic intermediate sequence removal for reduced memory accesses,Christophe Poucet; Stylianos Mamagkakis; David Atienza; Francky Catthoor,,,scopesemb2007.txt
+6,2007,paper,Whole-program linear-constant analysis with applications to link-time optimization,Ludo Van Put; Dominique Chanet; Koen De Bosschere,,,scopesemb2007.txt
+6,2007,paper,Efficient event-driven simulation of parallel processor architectures,Alexey Kupriyanov; Dmitrij Kissler; Frank Hannig; Jürgen Teich,,,scopesemb2007.txt
+6,2007,paper,Reducing fine-grain communication overhead in multithread code generation for heterogeneous MPSoC,Lisane B. de Brisolara; Sang-Il Han; Xavier Guerin; Luigi Carro; Ricardo Reis; Soo-Ik Chae; Ahmed Amine Jerraya,,,scopesemb2007.txt
+6,2007,paper,Optimal chain rule placement for instruction selection based on SSA graphs,Stefan Schäfer; Bernhard Scholz,,,scopesemb2007.txt
+6,2007,paper,Interference graphs for procedures in static single information form are interval graphs,Philip Brisk; Majid Sarrafzadeh,,,scopesemb2007.txt
+6,2007,paper,Improvements to the Psi-SSA representation,François de Ferrière,,,scopesemb2007.txt
+7,2008,paper,Integrated code generation by using fuzzy control system,Xiaoyan Jia; Jie Guo; Gerhard P. Fettweis,,,scopesemb2008.txt
+7,2008,paper,Optimal vs. heuristic integrated code generation for clustered VLIW architectures,Mattias V. Eriksson; Oskar Skoog; Christoph W. Kessler,,,scopesemb2008.txt
+7,2008,paper,"WCET-driven, code-size critical procedure cloning",Paul Lokuciejewski; Heiko Falk; Peter Marwedel; Henrik Theiling,,,scopesemb2008.txt
+7,2008,paper,Memory footprint reduction for embedded systems,Koen De Bosschere,,,scopesemb2008.txt
+7,2008,paper,Communication between nested loop programs via circular buffers in an embedded multiprocessor system,Tjerk Bijlsma; Marco Bekooij; Pierre G. Jansen; Gerard J. M. Smit,,,scopesemb2008.txt
+7,2008,paper,Fast source-level data assignment to dual memory banks,Alastair Colin Murray; Björn Franke,,,scopesemb2008.txt
+7,2008,paper,A new heuristic for SOA problem based on effective tie break function,Hesham S. Ali; Hatem M. El-Boghdadi; Samir I. Shaheen,,,scopesemb2008.txt
+7,2008,paper,A fully-non-transparent approach to the code location problem,Hugo Venturini; Frédéric Riss; Jean-Claude Fernandez; Miguel Santana,,,scopesemb2008.txt
+7,2008,paper,Fast cycle-approximate instruction set simulation,Björn Franke,,,scopesemb2008.txt
+8,2009,paper,Separate compilation for synchronous programs,Jens Brandt; Klaus Schneider,,,scopesemb2009.txt
+8,2009,paper,Accelerating WCET-driven optimizations by the invariant path paradigm: a case study of loop unswitching,Paul Lokuciejewski; Fatih Gedikli; Peter Marwedel,,,scopesemb2009.txt
+8,2009,paper,Register allocation deconstructed,David Ryan Koes; Seth Copen Goldstein,,,scopesemb2009.txt
+8,2009,paper,The PROMPT design principles for predictable multi-core architectures,Reinhard Wilhelm,,,scopesemb2009.txt
+8,2009,paper,Implementing AUTOSAR scheduling and resource management on an embedded SMT processor,Florian Kluge; Chenglong Yu; Jörg Mische; Sascha Uhrig; Theo Ungerer,,,scopesemb2009.txt
+8,2009,paper,The canals language and its compiler,Andreas Dahlin; Johan Ersfolk; Guyfu Yang; Haitham Habli; Johan Lilius,,,scopesemb2009.txt
+8,2009,paper,A design flow based on a domain specific language to concurrent development of device drivers and device controller simulation models,Edson B. Lisboa; Luciano Silva; Igino Chaves; Thiago Lima; Edna Barros,,,scopesemb2009.txt
+8,2009,paper,Certifying deadlock-freedom for BIP models,Jan Olaf Blech; Michaël Périn,,,scopesemb2009.txt
+8,2009,paper,Precise simulation of interrupts using a rollback mechanism,Florian Brandner,,,scopesemb2009.txt
+9,2010,paper,Parallel copy motion,Florent Bouchez; Quentin Colombet; Alain Darte; Fabrice Rastello; Christophe Guillon,,,scopesemb2010.txt
+9,2010,paper,B2P2: bounds based procedure placement for instruction TLB power reduction in embedded systems,Reiley Jeyapaul; Aviral Shrivastava,,,scopesemb2010.txt
+9,2010,paper,Interval analysis of microcontroller code using abstract interpretation of hardware and software,Jörg Brauer; Thomas Noll; Bastian Schlich,,,scopesemb2010.txt
+9,2010,paper,A compiler-based infrastructure for fault-tolerant co-design,Felipe Restrepo-Calle; Antonio Martínez-Álvarez; Hipólito Guzmán-Miranda; Francisco R. Palomo; Miguel A. Aguirre; Sergio Cuenca-Asensi,,,scopesemb2010.txt
+9,2010,paper,Workload characterization supporting the development of domain-specific compiler optimizations using decision trees for data mining,Damon Fenacci; Björn Franke; John Thomson,,,scopesemb2010.txt
+9,2010,paper,Modeling shared cache and bus in multi-cores for timing analysis,Sudipta Chattopadhyay; Abhik Roychoudhury; Tulika Mitra,,,scopesemb2010.txt
+9,2010,paper,A higher-order extension for imperative synchronous languages,Eric Vecchié; Jean-Pierre Talpin; Sébastien Boisgérault,,,scopesemb2010.txt
+9,2010,paper,Supporting islands of coherency for highly-parallel embedded architectures using compile-time virtualisation,Ian Gray; Neil C. Audsley,,,scopesemb2010.txt
+9,2010,paper,System level MPSoC design: a bright future for compiler technology?,Rainer Leupers,,,scopesemb2010.txt
+10,2011,paper,Decoupled graph-coloring register allocation with hierarchical aliasing,André Luiz Camargos Tavares; Quentin Colombet; Mariza Andrade da Silva Bigonha; Christophe Guillon; Fernando Magno Quintão Pereira; Fabrice Rastello,,,scopesemb2011.txt
+10,2011,paper,SMT-based optimization for synchronous programs,Yu Bai; Jens Brandt; Klaus Schneider,,,scopesemb2011.txt
+10,2011,paper,Enhanced structural analysis for C code reconstruction from IR code,Felix Engel; Rainer Leupers; Gerd Ascheid; Max Ferger; Marcel Beemster,,,scopesemb2011.txt
+10,2011,paper,Static run-time mode extraction by state partitioning in synchronous process networks,Michael Beyer; Sabine Glesner,,,scopesemb2011.txt
+10,2011,paper,A data parallel view on polyhedral process networks,Ana Balevic; Bart Kienhuis,,,scopesemb2011.txt
+10,2011,paper,Resource-aware programming and simulation of MPSoC architectures through extension of X10,Frank Hannig; Sascha Roloff; Gregor Snelting; Jürgen Teich; Andreas Zwinkau,,,scopesemb2011.txt
+10,2011,paper,The case for application specific compilers,Marcel Beemster,,,scopesemb2011.txt
+11,2012,paper,CLASSY: a clock analysis system for rapid prototyping of embedded applications on MPSoCs,Xin An; Sarra Boumedien; Abdoulaye Gamatié; Éric Rutten,,,scopesemb2012.txt
+11,2012,paper,Decoupled inter- and intra-application scheduling for composable and robust embedded MPSoC platforms,Anca Mariana Molnos; Ashkan Beyranvand Nejad; Ba Thang Nguyen; Sorin Cotofana; Kees Goossens,,,scopesemb2012.txt
+11,2012,paper,Exploration of heuristic scheduling algorithms for 3D multicore processors,Thomas Canhao Xu; Pasi Liljeberg; Juha Plosila; Hannu Tenhunen,,,scopesemb2012.txt
+11,2012,paper,Hardware virtualization-driven software task switching in reconfigurable multi-processor system-on-chip architectures,Alexander Biedermann; Sorin A. Huss,,,scopesemb2012.txt
+11,2012,paper,Debugging component-based embedded applications,Kevin Pouget; Vania Marangozova-Martin; Miguel Santana; Jean-François Méhaut,,,scopesemb2012.txt
+11,2012,paper,Fast architecture evaluation of heterogeneous MPSoCs by host-compiled simulation,Sascha Roloff; Frank Hannig; Jürgen Teich,,,scopesemb2012.txt
+11,2012,paper,Dynamic method to evaluate code optimization effectiveness,Carlos H. A. Costa; José E. Moreira; Guilherme C. Januario; Paulo S. L. M. Barreto,,,scopesemb2012.txt
+12,2013,paper,Embedded on-chip reliability: it's a thermal challenge,Jörg Henkel,,,scopesemb2013.txt
+12,2013,paper,OpenStream: a data-flow approach to solving the von Neumann bottlenecks,Antoniu Pop,,,scopesemb2013.txt
+12,2013,paper,Cyclo-static DataFlow phases scheduling optimization for buffer sizes minimization,Mohamed Benazouz; Alix Munier Kordon,,,scopesemb2013.txt
+12,2013,paper,Dataflow analysis for multiprocessor systems with non-starvation-free schedulers,Joost P. H. M. Hausmans; Maarten Wiggers; Stefan J. Geuns; Marco Bekooij,,,scopesemb2013.txt
+12,2013,paper,Optimal placement of bank selection instructions in polynomial time,Philipp Klaus Krause,,,scopesemb2013.txt
+12,2013,paper,Solving the simple offset assignment problem as a traveling salesman,Michael Jünger; Sven Mallach,,,scopesemb2013.txt
+12,2013,paper,Designer-in-the-loop recoding of ESL models using static parallel access conflict analysis,Xu Han; Weiwei Chen; Rainer Dömer,,,scopesemb2013.txt
+12,2013,paper,Reducing startup time of a deterministic virtualizing runtime environment,Martin Däumler; Matthias Werner,,,scopesemb2013.txt
+12,2013,paper,Design of safety-critical Java level 1 applications using affine abstract clocks,Adnan Bouakaz; Jean-Pierre Talpin,,,scopesemb2013.txt
+12,2013,paper,On the dictionary compression for Java card environment,Massimiliano Zilli; Wolfgang Raschke; Johannes Loinig; Reinhold Weiss; Christian Steger,,,scopesemb2013.txt
+12,2013,paper,NoC simulation in heterogeneous architectures for PGAS programming model,Sascha Roloff; Andreas Weichslgartner; Jan Heißwolf; Frank Hannig; Jürgen Teich,,,scopesemb2013.txt
+12,2013,paper,GPU-CC: a reconfigurable GPU architecture with communicating cores,Gert-Jan van den Braak; Henk Corporaal,,,scopesemb2013.txt
+12,2013,paper,Generating hardware specific code at different abstraction levels using Averest,Omair Rafique; Manuel Gesell; Klaus Schneider,,,scopesemb2013.txt
+12,2013,paper,Constraint-based code generation,Roberto Castañeda Lozano; Gabriel Hjort Blindell; Mats Carlsson; Frej Drejhammar; Christian Schulte,,,scopesemb2013.txt
+12,2013,paper,Runtime resource allocation for software pipelines,Janmartin Jahn; Sebastian Kobbe; Santiago Pagani; Jian-Jia Chen; Jörg Henkel,,,scopesemb2013.txt
+13,2014,paper,A framework for dynamic parallelization of FPGA-accelerated applications,Jeremy Fowers; Jianye Liu; Greg Stitt,,,scopesemb2014.txt
+13,2014,paper,Single-rate approximations of cyclo-static synchronous dataflow graphs,Robert de Groote; Philip K. F. Hölzenspies; Jan Kuper; Gerard J. M. Smit,,,scopesemb2014.txt
+13,2014,paper,Temporal analysis model extraction for optimizing modal multi-rate stream processing applications,Stefan J. Geuns; Joost P. H. M. Hausmans; Marco Bekooij,,,scopesemb2014.txt
+13,2014,paper,Software code generation for dynamic dataflow programs,Gustav Cedersjö; Jörn W. Janneck,,,scopesemb2014.txt
+13,2014,paper,Fast and efficient dataflow graph generation,Bruno Bodin; Youen Lesparre; Jean-Marc Delosme; Alix Munier Kordon,,,scopesemb2014.txt
+13,2014,paper,Optimal general offset assignment,Sven Mallach; Roberto Castañeda Lozano,,,scopesemb2014.txt
+13,2014,paper,A lightweight incremental analysis and profiling framework for embedded devices,Sara Elshobaky; Ahmed El-Mahdy; Erven Rohou; Layla A. A. El-Sayed; Mohamed Nazih ElDerini,,,scopesemb2014.txt
+13,2014,paper,Exploiting critical data regions to reduce data cache energy consumption,K. Ananda Vardhan; Y. N. Srikant,,,scopesemb2014.txt
+13,2014,paper,Energy-aware parallelization flow and toolset for C code,Mihai T. Lazarescu; Albert Cohen; Adrien Guatto; Nhat Minh Lê; Luciano Lavagno; Antoniu Pop; Manuel Prieto; Andrei Sergeevich Terechko; Alexandru Sutii,,,scopesemb2014.txt
+13,2014,paper,Improving ESL power models using switching activity information from timed functional models,Stefan Schürmans; Diandian Zhang; Rainer Leupers; Gerd Ascheid; Xiaotao Chen,,,scopesemb2014.txt
+13,2014,paper,Minimizing the cost of synchronisations in the WCET of real-time parallel programs,Haluk Ozaktas; Christine Rochange; Pascal Sainrat,,,scopesemb2014.txt
+13,2014,paper,Temporal analysis flow based on an enabling rate characterization for multi-rate applications executed on mpsocs with non-starvation-free schedulers,Joost P. H. M. Hausmans; Stefan J. Geuns; Maarten Wiggers; Marco Bekooij,,,scopesemb2014.txt
+13,2014,paper,A parallel action language for embedded applications and its compilation flow,Ivan Llopard; Albert Cohen; Christian Fabre; Nicolas Hili,,,scopesemb2014.txt
+13,2014,paper,A verified transformation: from polychronous programs to a variant of clocked guarded actions,Zhibin Yang; Jean-Paul Bodeveix; Mamoun Filali; Kai Hu; Dianfu Ma,,,scopesemb2014.txt
+13,2014,paper,A parallelizing compiler for multicore systems,José M. Andión; Manuel Arenaz; Gabriel Rodríguez; Juan Touriño,,,scopesemb2014.txt
+14,2015,paper,Computation in Memory for Data-Intensive Applications: Beyond CMOS and beyond Von- Neumann,Said Hamdioui,,,scopesemb2015.txt
+14,2015,paper,Adaptive Isolation for Predictable MPSoC Stream Processing,Jürgen Teich,,,scopesemb2015.txt
+14,2015,paper,Programming Strategies for Contextual Runtime Specialization,Tiago Carvalho; Pedro Pinto; João M. P. Cardoso,,,scopesemb2015.txt
+14,2015,paper,Static analysis of energy consumption for LLVM IR programs,Neville Grech; Kyriakos Georgiou; James Pallister; Steve Kerrison; Jeremy Morse; Kerstin Eder,,,scopesemb2015.txt
+14,2015,paper,Bytewise Register Allocation,Philipp Klaus Krause,,,scopesemb2015.txt
+14,2015,paper,Utilization Improvement by Enforcing Mutual Exclusive Task Execution in Modal Stream Processing Applications,Guus Kuiper; Stefan J. Geuns; Marco Bekooij,,,scopesemb2015.txt
+14,2015,paper,Efficient Compilation of Stream Programs for Heterogeneous Architectures: A Model-Checking based approach,Rajesh Kumar Thakur; Y. N. Srikant,,,scopesemb2015.txt
+14,2015,paper,Plasmon-based Virus Detection on Heterogeneous Embedded Systems,Olaf Neugebauer; Pascal Libuschewski; Michael Engel; Heinrich Müller; Peter Marwedel,,,scopesemb2015.txt
+14,2015,paper,Use of Previously Acquired Positioning of Optimizations for Phase Ordering Exploration,Ricardo Nobre; Luiz G. A. Martins; João M. P. Cardoso,,,scopesemb2015.txt
+14,2015,paper,Throughput-optimizing Compilation of Dataflow Applications for Multi-Cores using Quasi-Static Scheduling,Tobias Schwarzer; Joachim Falk; Michael Glaß; Jürgen Teich; Christian Zebelein; Christian Haubelt,,,scopesemb2015.txt
+14,2015,paper,A Toolflow for Parallelization of Embedded Software in Multicore DSP Platforms,Miguel Angel Aguilar; Rainer Leupers; Gerd Ascheid; Nikolaos Kavvadias,,,scopesemb2015.txt
+14,2015,paper,Is dynamic compilation possible for embedded systems?,Henri-Pierre Charles; Victor Lomüller,,,scopesemb2015.txt
+14,2015,paper,Application-Specific Architecture Exploration Based on Processor-Agnostic Performance Estimation,Juan Fernando Eusse; Luis Gabriel Murillo; Christopher McGirr; Rainer Leupers; Gerd Ascheid,,,scopesemb2015.txt
+14,2015,paper,"A model-based, single-source approach to design-space exploration and synthesis of mixed-criticality systems",Fernando Herrera; Pablo Peñil; Eugenio Villar,,,scopesemb2015.txt
+14,2015,paper,A Concept of Vector Clock Utilization in an Iterative Tracing Approach for Distributed Embedded Systems,Robert Hoettger; Burkhard Igel,,,scopesemb2015.txt
+14,2015,paper,High-level software-pipelining in LLVM,Roel Jordans; Henk Corporaal,,,scopesemb2015.txt
+14,2015,paper,Schedulability Aware WCET-Optimization of Periodic Preemptive Hard Real-Time Multitasking Systems,Arno Luppold; Heiko Falk,,,scopesemb2015.txt
+14,2015,paper,Fast Crown Scheduling Heuristics for Energy-Efficient Mapping and Scaling of Moldable Streaming Tasks on Many-Core Systems,Nicolas Melot; Christoph W. Kessler; Jörg Keller; Patrick Eitschberger,,,scopesemb2015.txt
+14,2015,paper,Modular translation validation of a full-sized synchronous compiler using off-the-shelf verification tools,Van Chan Ngo; Jean-Pierre Talpin; Thierry Gautier; Loïc Besnard; Paul Le Guernic,,,scopesemb2015.txt
+14,2015,paper,An Energy Efficient Message Passing Synchronization Algorithm for Concurrent Data Structures in Embedded Systems,Lazaros Papadopoulos; Dimitrios Soudris,,,scopesemb2015.txt
+14,2015,paper,VLIW Code Generation for a Convolutional Network Accelerator,Maurice Peemen; Wisnu Pramadi; Bart Mesman; Henk Corporaal,,,scopesemb2015.txt
+14,2015,paper,Runtime Adaptation of Application Execution under Thermal and Power Constraints in Massively Parallel Processor Arrays,Éricles Sousa; Frank Hannig; Jürgen Teich; Qingqing Chen; Ulf Schlichtmann,,,scopesemb2015.txt
+14,2015,paper,A framework for optimizing OpenVX applications performance on embedded manycore accelerators,Giuseppe Tagliavini; Germain Haugou; Andrea Marongiu; Luca Benini,,,scopesemb2015.txt
+14,2015,paper,Modeling Exclusive Memory Access for a Time-Decoupled Parallel SystemC Simulator,Jan Henrik Weinstock; Rainer Leupers; Gerd Ascheid,,,scopesemb2015.txt
+14,2015,paper,Synchronous Reactive Nano-Kernels: Exploring the Limits of Power and Energy Efficiency in Embedded Systems,Bartosz Ziólek; Mariusz Ryndzionek; Zbigniew Chamski; Piotr Romaniuk,,,scopesemb2015.txt
+15,2016,paper,From dataflow analysis basics to the programming of ASICs,Marco Bekooij,,,scopesemb2016.txt
+15,2016,paper,Cross-Layer Reliability Modeling and Optimization: Compiler and Run-Time System Interactions,Muhammad Shafique; Semeen Rehman; Florian Kriebel; Jörg Henkel,,,scopesemb2016.txt
+15,2016,paper,Compiler-Directed Data Locality Optimization in MATLAB,Christakis Lezos; Ioannis Latifis; Grigoris Dimitroulakos; Konstantinos Masselos,,,scopesemb2016.txt
+15,2016,paper,Scalable DFA Compilation for High-Performance Regular-Expression Matching,Jan van Lunteren,,,scopesemb2016.txt
+15,2016,paper,A Design Framework for Mapping Vectorized Synchronous Dataflow Graphs onto CPU-GPU Platforms,Shuoxin Lin; Yanzhou Liu; William Plishker; Shuvra S. Bhattacharyya,,,scopesemb2016.txt
+15,2016,paper,CSDFa: A Model for Exploiting the Trade-Off between Data and Pipeline Parallelism,Peter Koek; Stefan J. Geuns; Joost P. H. M. Hausmans; Henk Corporaal; Marco Bekooij,,,scopesemb2016.txt
+15,2016,paper,In-Place Update in a Dataflow Synchronous Language: A Retiming-Enabled Language Experiment,Ulysse Beaugnon; Albert Cohen; Marc Pouzet,,,scopesemb2016.txt
+15,2016,paper,Introducing MoC Drivers for the Integration of Sensor-Actuator Behaviors in Model-Based Design Flows of Embedded Systems,Omair Rafique; Klaus Schneider,,,scopesemb2016.txt
+15,2016,paper,HAPI: An Event-Driven Simulator for Real-Time Multiprocessor Systems,Philip S. Kurtin; Joost P. H. M. Hausmans; Marco Bekooij,,,scopesemb2016.txt
+15,2016,paper,Vectorization in PyPy's Tracing Just-In-Time Compiler,Richard Plangger; Andreas Krall,,,scopesemb2016.txt
+15,2016,paper,Cache-Aware Instruction SPM Allocation for Hard Real-Time Systems,Arno Luppold; Christina Kittsteiner; Heiko Falk,,,scopesemb2016.txt
+15,2016,paper,Practical Challenges of ILP-based SPM Allocation Optimizations,Dominic Oehlert; Arno Luppold; Heiko Falk,,,scopesemb2016.txt
+15,2016,paper,Determining Performance Boundaries on High-Level System Specifications,Wouter van Teijlingen; Rene van Leuken; Carlo Galuzzi; Bart Kienhuis,,,scopesemb2016.txt
+15,2016,paper,Compositional Temporal Analysis Method for Fixed Priority Pre-emptive Scheduled Modal Stream Processing Applications,Guus Kuiper; Stefan J. Geuns; Joost P. H. M. Hausmans; Marco Bekooij,,,scopesemb2016.txt
+15,2016,paper,Automatic Generation of Thread Communication Graphs from SystemC Source Code,Tim Schmidt; Guantao Liu; Rainer Dömer,,,scopesemb2016.txt
+15,2016,paper,RDBG: a Reactive Programs Extensible Debugger,Erwan Jahier,,,scopesemb2016.txt
+15,2016,paper,"Energy-Optimized Static Scheduling for Many-Cores with Task Parallelization, DVFS and Core Consolidation",Nicolas Melot; Christoph W. Kessler; Jörg Keller,,,scopesemb2016.txt
+15,2016,paper,Machine Learning Approach to Generate Pareto Front for List-scheduling Algorithms,Pham Nam Khanh; Akash Kumar; Khin Mi Mi Aung,,,scopesemb2016.txt
+15,2016,paper,Sporadic Task Handling in Time-Triggered Systems,Matthias Freier; Jian-Jia Chen,,,scopesemb2016.txt
+15,2016,paper,A Task-Level Monitoring Framework for Multi-Processor Platforms,Philipp Ittershagen; Kim Grüttner; Wolfgang Nebel,,,scopesemb2016.txt
+15,2016,paper,Design-Time/Run-Time Mapping of Security-Critical Applications in Heterogeneous MPSoCs,Andreas Weichslgartner; Stefan Wildermann; Johannes Götzfried; Felix C. Freiling; Michael Glaß; Jürgen Teich,,,scopesemb2016.txt
+15,2016,paper,Exploiting Configuration Dependencies for Rapid Area-efficient Customization of Soft-core Processors,Deshya Wijesundera; Alok Prakash; Siew Kei Lam; Thambipillai Srikanthan,,,scopesemb2016.txt
+15,2016,paper,Studying the Impact of Bit Switching on CPU Energy,Ghassan Shobaki; Najm Eldeen Abu Rmaileh; Jafar Jamal,,,scopesemb2016.txt
+15,2016,paper,A Rule-based Methodology for Hardware Configuration Validation in Embedded Systems,Lin Li; Philipp Wagner; Ramesh Ramaswamy; Albrecht Mayer; Thomas Wild; Andreas Herkersdorf,,,scopesemb2016.txt
+15,2016,paper,A Lightweight Design Space Exploration and Optimization Language,Alexander Diewald; Sebastian Voss; Simon Barner,,,scopesemb2016.txt
+15,2016,paper,An Extensible Platform Description Language Supporting Retargetable Toolchains and Adaptive Execution,Christoph W. Kessler; Lu Li; Aras Atalar; Alin Dobre,,,scopesemb2016.txt
+15,2016,paper,Exploring Single Source Shortest Path Parallelization on Shared Memory Accelerators,Daniele Palossi; Andrea Marongiu,,,scopesemb2016.txt
+16,2017,paper,Numerical Accuracy Improvement by Interprocedural Program Transformation,Nasrine Damouche; Matthieu Martel; Alexandre Chapoutot,,,scopesemb2017.txt
+16,2017,paper,TETRiS: a Multi-Application Run-Time System for Predictable Execution of Static Mappings,Andrés Goens; Robert Khasanov; Jerónimo Castrillón; Marcus Hähnel; Till Smejkal; Hermann Härtig,,,scopesemb2017.txt
+16,2017,paper,Robust Mapping of Process Networks to Many-Core Systems using Bio-Inspired Design Centering,Gerald Hempel; Andrés Goens; Jerónimo Castrillón; Josefine Asmus; Ivo F. Sbalzarini,,,scopesemb2017.txt
+16,2017,paper,Constructing HPSSA over SSA,Smriti Jaiswal; Praveen Hegde; Subhajit Roy,,,scopesemb2017.txt
+16,2017,paper,Hybrid Latency Minimization Approach using Model Checking and Dataflow Analysis,Guus Kuiper; Philip S. Kurtin; Marco Bekooij,,,scopesemb2017.txt
+16,2017,paper,Data Dependent Energy Modeling for Worst Case Energy Consumption Analysis,James Pallister; Steve Kerrison; Jeremy Morse; Kerstin Eder,,,scopesemb2017.txt
+16,2017,paper,Combining Dataflow Applications and Real-time Task Sets on Multi-core Platforms,Hazem Ismail Ali; Benny Akesson; Luís Miguel Pinho,,,scopesemb2017.txt
+16,2017,paper,Exploiting Predictability in Dynamic Network Communication for Power-Efficient Data Transmission in LTE Radio Systems,Peter Brand; Jonathan Ah Sue; Johannes Brendel; Joachim Falk; Ralph Hasholzner; Jürgen Teich; Stefan Wildermann,,,scopesemb2017.txt
+16,2017,paper,Enabling zero-copy OpenMP offloading on the PULP many-core accelerator,Alessandro Capotondi; Andrea Marongiu,,,scopesemb2017.txt
+16,2017,paper,Stencil Autotuning with Ordinal Regression: Extended Abstract,Biagio Cosenza; Juan José Durillo; Stefano Ermon; Ben H. H. Juurlink,,,scopesemb2017.txt
+16,2017,paper,The LPGPU2 Project: Low-Power Parallel Computing on GPUs: Extended Abstract,Ben H. H. Juurlink; Jan Lucas; Nadjib Mammeri; Martyn Bliss; Georgios Keramidas; Chrysa Kokkala; Andrew Richards,,,scopesemb2017.txt
+16,2017,paper,Automatic Conversion of Simulink Models to SysteMoC Actor Networks,Martín Letras; Joachim Falk; Stefan Wildermann; Jürgen Teich,,,scopesemb2017.txt
+16,2017,paper,On the Accuracy of Near-Optimal CPU-Based Path Planning for UAVs,Daniele Palossi; Andrea Marongiu; Luca Benini,,,scopesemb2017.txt
+16,2017,paper,Self-Adaptive FPGA-Based Image Processing Filters Using Approximate Arithmetics,Jutta Pirkl; Andreas Becher; Jorge Echavarria; Jürgen Teich; Stefan Wildermann,,,scopesemb2017.txt
+17,2018,paper,Exploiting Specification Modularity to Prune the Optimization-Space of Manufacturing Systems,João Bastos; Sander Stuijk; Jeroen Voeten; Ramon R. H. Schiffelers; Henk Corporaal,,,scopesemb2018.txt
+17,2018,paper,Optimizing Worst-Case Execution Times Using Mainstream Compilers,Martin Becker; Samarjit Chakraborty,,,scopesemb2018.txt
+17,2018,paper,Towards a verified Lustre compiler with modular reset,Timothy Bourke; Lélio Brun; Marc Pouzet,,,scopesemb2018.txt
+17,2018,paper,Reinforcement Learning for Power-Efficient Grant Prediction in LTE,Peter Brand; Joachim Falk; Jonathan Ah Sue; Johannes Brendel; Ralph Hasholzner; Jürgen Teich,,,scopesemb2018.txt
+17,2018,paper,Restricted Scheduling Windows for Dynamic Fault-Tolerant Primary/Backup Approach-Based Scheduling on Embedded Systems,Petr Dobiás; Emmanuel Casseau; Oliver Sinnen,,,scopesemb2018.txt
+17,2018,paper,On the Cost of Freedom From Interference in Heterogeneous SoCs,Björn Forsberg; Luca Benini; Andrea Marongiu,,,scopesemb2018.txt
+17,2018,paper,Less is More: Exploiting the Standard Compiler Optimization Levels for Better Performance and Energy Consumption,Kyriakos Georgiou; Craig Blackmore; Samuel Xavier-de-Souza; Kerstin Eder,,,scopesemb2018.txt
+17,2018,paper,stdcbench: A Benchmark for Small Systems,Philipp Klaus Krause,,,scopesemb2018.txt
+17,2018,paper,Fast and Portable Vector DSP Simulation Through Automatic Vectorization,Jumana Mundichipparakkal; Mohamed A. Bamakhrama; Roel Jordans,,,scopesemb2018.txt
+17,2018,paper,Multi-Criteria Compiler-Based Optimization of Hard Real-Time Systems,Kateryna Muts; Arno Luppold; Heiko Falk,,,scopesemb2018.txt
+17,2018,paper,Mitigating Data Cache Aging through Compiler-Driven Memory Allocation,Dominic Oehlert; Arno Luppold; Heiko Falk,,,scopesemb2018.txt
+17,2018,paper,"Interrelations between Software Quality Metrics, Performance and Energy Consumption in Embedded Applications",Lazaros Papadopoulos; Charalampos Marantos; Georgios Digkas; Apostolos Ampatzoglou; Alexander Chatzigeorgiou; Dimitrios Soudris,,,scopesemb2018.txt
+17,2018,paper,Control Flow Vectorization for ARM NEON,Angela Pohl; Biagio Cosenza; Ben H. H. Juurlink,,,scopesemb2018.txt
+17,2018,paper,Automatic Kernel Fusion for Image Processing DSLs,Bo Qiao; Oliver Reiche; Frank Hannig; Jürgen Teich,,,scopesemb2018.txt
+17,2018,paper,Measuring and Modeling Energy Consumption of Embedded Systems for Optimizing Compilers,Mikko Roth; Arno Luppold; Heiko Falk,,,scopesemb2018.txt
+17,2018,paper,Automatic Optimization of Redundant Message Routings in Automotive Networks,Fedor Smirnov; Felix Reimann; Jürgen Teich; Zhao Han; Michael Glaß,,,scopesemb2018.txt
+17,2018,paper,Toward Efficient Many-core Scheduling of Partial Expansion Graphs,Hai Nam Tran; Shuvra S. Bhattacharyya; Jean-Pierre Talpin; Thierry Gautier,,,scopesemb2018.txt
+17,2018,paper,MASES: Mobility And Slack Enhanced Scheduling For Latency-Optimized Pipelined Dataflow Graphs,Wenxiao Yu; Jacob Kornerup; Andreas Gerstlauer,,,scopesemb2018.txt
+18,2019,paper,CIM-SIM: Computation In Memory SIMuIator,Ali BanaGozar; Kanishkan Vadivel; Sander Stuijk; Henk Corporaal; Stephan Wong; Muath Abu Lebdeh; Jintao Yu; Said Hamdioui,,,scopesemb2019.txt
+18,2019,paper,A New Mapping Methodology for Coarse-Grained Programmable Systolic Architectures,Elias Barbudo; Eva Dokládalová; Thierry Grandpierre; Laurent George,,,scopesemb2019.txt
+18,2019,paper,WCET Analysis meets Virtual Prototyping: Improving Source-Level Timing Annotations,Martin Becker; Marius Pazaj; Samarjit Chakraborty,,,scopesemb2019.txt
+18,2019,paper,Memory and Parallelism Analysis Using a Platform-Independent Approach,Stefano Corda; Gagandeep Singh; Ahsan Javed Awan; Roel Jordans; Henk Corporaal,,,scopesemb2019.txt
+18,2019,paper,Reachability Analysis of Hybrid Automata with Clocked Linear Dynamics,Viktorio S. el Hakim; Marco Bekooij,,,scopesemb2019.txt
+18,2019,paper,Memristors for Programmable Circuits Controlled by Embedded Systems,Philipp Grothe; Jan Haase,,,scopesemb2019.txt
+18,2019,paper,SYCL Code Generation for Multigrid Methods,Stefan Groth; Christian Schmitt; Jürgen Teich; Frank Hannig,,,scopesemb2019.txt
+18,2019,paper,Multi-Objective Optimization for the Compiler of Real-Time Systems based on Flower Pollination Algorithm,Shashank Jadhav; Heiko Falk,,,scopesemb2019.txt
+18,2019,paper,Global optimization of operand transfer fusion in heterogeneous computing,Christoph W. Kessler,,,scopesemb2019.txt
+18,2019,paper,Can Flexible Multi-Core Scheduling Help to Execute Machine Learning Algorithms Resource-Efficiently?,Helena Kotthaus; Lea Schönberger; Andreas Lang; Jian-Jia Chen; Peter Marwedel,,,scopesemb2019.txt
+18,2019,paper,On the Analytic Evaluation of Schedules via Max-Plus Algebra for DSE of Multi-Core Architectures,Martín Letras; Joachim Falk; Tobias Schwarzer; Jürgen Teich,,,scopesemb2019.txt
+18,2019,paper,Compiler-Based Code Compression for Hard Real-Time Systems,Kateryna Muts; Arno Luppold; Heiko Falk,,,scopesemb2019.txt
+18,2019,paper,Favorable Adjustment of Periods for Reduced Hyperperiods in Real-Time Systems,Dominic Oehlert; Arno Luppold; Heiko Falk,,,scopesemb2019.txt
+18,2019,paper,Towards Efficient Code Generation for Exposed Datapath Architectures,Kanishkan Vadivel; Roel Jordans; Sander Stuijk; Henk Corporaal; Pekka Jääskeläinen; Heikki Kultala,,,scopesemb2019.txt
+19,2020,paper,Data-layout optimization based on memory-access-pattern analysis for source-code performance improvement,Riyane Sid Lakhdar; Henri-Pierre Charles; Maha Kooli,,,scopesemb2020.txt
+19,2020,paper,Scheduling of moldable fork-join tasks with inter- and intra-task communications,Hiroki Nishikawa; Kana Shimada; Ittetsu Taniguchi; Hiroyuki Tomiyama,,,scopesemb2020.txt
+19,2020,paper,On the implementation and execution of adaptive streaming applications modeled as MADF,Sobhan Niknam; Peng Wang; Todor P. Stefanov,,,scopesemb2020.txt
+19,2020,paper,Compiling synchronous languages to optimal move code for exposed datapath architectures,Marc Dahlem; Klaus Schneider,,,scopesemb2020.txt
+19,2020,paper,Design space exploration for layer-parallel execution of convolutional neural networks on CGRAs,Christian Heidorn; Frank Hannig; Jürgen Teich,,,scopesemb2020.txt
+19,2020,paper,Compiler-based WCET prediction performing function specialization,Kateryna Muts; Heiko Falk,,,scopesemb2020.txt
+19,2020,paper,Programming tensor cores from an image processing DSL,Savvas Sioutas; Sander Stuijk; Twan Basten; Lou J. Somers; Henk Corporaal,,,scopesemb2020.txt
+19,2020,paper,OpenMP to CUDA graphs: a compiler-based transformation to enhance the programmability of NVIDIA devices,Chenle Yu; Sara Royuela; Eduardo Quiñones,,,scopesemb2020.txt
+19,2020,paper,Reviewing inference performance of state-of-the-art deep learning frameworks,Berk Ulker; Sander Stuijk; Henk Corporaal; Rob G. J. Wijnhoven,,,scopesemb2020.txt
+19,2020,paper,Analog implementation of arithmetic operations on real memristors,Thore Kolms; Andreas Waldner; Christine Lang; Philipp Grothe; Jan Haase,,,scopesemb2020.txt
+19,2020,paper,Efficient parallel reduction on GPUs with Hipacc,Bo Qiao; Oliver Reiche; M. Akif Özkan; Jürgen Teich; Frank Hannig,,,scopesemb2020.txt
+19,2020,paper,"A secure hardware-software solution based on RISC-V, logic locking and microkernel",Dominik Sisejkovic; Farhad Merchant; Lennart M. Reimann; Rainer Leupers; Massimiliano Giacometti; Sascha Kegreiß,,,scopesemb2020.txt
+19,2020,paper,Exploration of GPU sharing policies under GEMM workloads,Ioannis Oroutzoglou; Dimosthenis Masouros; Konstantina Koliogeorgi; Sotirios Xydis; Dimitrios Soudris,,,scopesemb2020.txt
+19,2020,paper,Configuring loosely time-triggered wireless control software,Philipp H. Kindt; Sumana Ghosh; Samarjit Chakraborty,,,scopesemb2020.txt
+19,2020,paper,Portable exploitation of parallel and heterogeneous HPC architectures in neural simulation using SkePU,Sotirios Panagiotou; August Ernstsson; Johan Ahlqvist; Lazaros Papadopoulos; Christoph W. Kessler; Dimitrios Soudris,,,scopesemb2020.txt
+19,2020,paper,Cross-layer approaches for improving the dependability of deep learning systems,Muhammad Abdullah Hanif; Le Ha Hoang; Muhammad Shafique,,,scopesemb2020.txt
+19,2020,paper,Real-time audio processing for hearing aids using a model-based bayesian inference framework,Martin Roa Villescas; Bert de Vries; Sander Stuijk; Henk Corporaal,,,scopesemb2020.txt
+20,2021,paper,Efficient Application of Tensor Core Units for Convolving Images,Stefan Groth; Jürgen Teich; Frank Hannig,,,scopesemb2021.txt
+20,2021,paper,FADE: FaaS-inspired application decomposition and Energy-aware function placement on the Edge,Achilleas Tzenetopoulos; Charalampos Marantos; Giannos Gavrielides; Sotirios Xydis; Dimitrios Soudris,,,scopesemb2021.txt
+20,2021,paper,LoopOpt: Declarative Transformations Made Easy,Lorenzo Chelini; Martin Kong; Tobias Grosser; Henk Corporaal,,,scopesemb2021.txt
+20,2021,paper,How to exploit sparsity in RNNs on event-driven architectures,Jarno Brils; Luc Waeijen; Arash Pourtaherian,,,scopesemb2021.txt
+20,2021,paper,Predicting Objectives on a Reduced Search Space of Multiobjective Function Inlining,Kateryna Muts; Heiko Falk,,,scopesemb2021.txt
+20,2021,paper,So Far So Good: Self-Adaptive Dynamic Checkpointing for Intermittent Computation based on Self-Modifying Code,Bahram Yarahmadi; Erven Rohou,,,scopesemb2021.txt
+20,2021,paper,lospre in linear time,Philipp Klaus Krause,,,scopesemb2021.txt

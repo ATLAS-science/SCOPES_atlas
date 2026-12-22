@@ -1,0 +1,11 @@
+# SCOPES 2011 (14th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/1988932) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Decoupled graph-coloring register allocation with hierarchical aliasing | André Luiz Camargos Tavares {André Luiz Camargos Tavares Dblpbedxhaih}; Quentin Colombet {Quentin Colombet Dblpcgxbadaa}; Mariza Andrade da Silva Bigonha {Mariza Andrade da Silva Bigonha Dblpjbxhdj}; Christophe Guillon {Christophe Guillon Dblpefxfja}; Fernando Magno Quintão Pereira {Fernando Magno Quintão Pereira Dblppxfmqpereira}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}
+SMT-based optimization for synchronous programs | Yu Bai {Yu Bai Dblpadxgdcfyd}; Jens Brandt {Jens Brandt Dblpbxjensbrandt}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+Enhanced structural analysis for C code reconstruction from IR code | Felix Engel {Felix Engel Dblpjixbcbe}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Gerd Ascheid {Gerd Ascheid Dblpacxfddg}; Max Ferger {Max Ferger Dblpegxbbddf}; Marcel Beemster {Marcel Beemster Dblpgixcbee}
+Static run-time mode extraction by state partitioning in synchronous process networks | Michael Beyer {Michael Beyer Dblpfcxggfa}; Sabine Glesner {Sabine Glesner Dblpbexdgea}
+A data parallel view on polyhedral process networks | Ana Balevic {Ana Balevic Dblpgfxcibh}; Bart Kienhuis {Bart Kienhuis Dblpahxcdca}
+Resource-aware programming and simulation of MPSoC architectures through extension of X10 | Frank Hannig {Frank Hannig Dblpjexbbed}; Sascha Roloff {Sascha Roloff Dblpafxbbagb}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Andreas Zwinkau {Andreas Zwinkau Dblpbcxjafa}
+The case for application specific compilers | Marcel Beemster {Marcel Beemster Dblpgixcbee}

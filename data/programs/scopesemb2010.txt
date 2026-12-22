@@ -1,0 +1,13 @@
+# SCOPES 2010 (13th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/1811212) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Parallel copy motion | Florent Bouchez {Florent Bouchez Dblphcxbafe}; Quentin Colombet {Quentin Colombet Dblpcgxbadaa}; Alain Darte {Alain Darte Dblpdxalaindarte}; Fabrice Rastello {Fabrice Rastello Dblphgxiei}; Christophe Guillon {Christophe Guillon Dblpefxfja}
+B2P2: bounds based procedure placement for instruction TLB power reduction in embedded systems | Reiley Jeyapaul {Reiley Jeyapaul Dblpibxdiig}; Aviral Shrivastava {Aviral Shrivastava Dblphexbggj}
+Interval analysis of microcontroller code using abstract interpretation of hardware and software | Jörg Brauer {Jörg Brauer Dblpghxhde}; Thomas Noll {Thomas Noll Dblpdbxceiyb}; Bastian Schlich {Bastian Schlich Dblpidxgddc}
+A compiler-based infrastructure for fault-tolerant co-design | Felipe Restrepo-Calle {Felipe Restrepo-Calle Dblpjhxjade}; Antonio Martínez-Álvarez {Antonio Martínez-Álvarez Dblpdexjfii}; Hipólito Guzmán-Miranda {Hipólito Guzmán-Miranda Dblpcjxgead}; Francisco R. Palomo {Francisco R. Palomo Dblphhxbghj}; Miguel A. Aguirre {Miguel A. Aguirre Dblpidxdije}; Sergio Cuenca-Asensi {Sergio Cuenca-Asensi Dblpgexdfdi}
+Workload characterization supporting the development of domain-specific compiler optimizations using decision trees for data mining | Damon Fenacci {Damon Fenacci Dblpjhxifhc}; Björn Franke {Björn Franke Dblpfgxedeb}; John Thomson {John Thomson Dblphhxgdaa}
+Modeling shared cache and bus in multi-cores for timing analysis | Sudipta Chattopadhyay {Sudipta Chattopadhyay Dblpcbxhggayb}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}; Tulika Mitra {Tulika Mitra Dblpccxfjif}
+A higher-order extension for imperative synchronous languages | Eric Vecchié {Eric Vecchié Dblpcixjhg}; Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}; Sébastien Boisgérault {Sébastien Boisgérault Dblpaixbafdg}
+Supporting islands of coherency for highly-parallel embedded architectures using compile-time virtualisation | Ian Gray {Ian Gray Dblpafxhefe}; Neil C. Audsley {Neil C. Audsley Dblpagxiji}
+System level MPSoC design: a bright future for compiler technology? | Rainer Leupers {Rainer Leupers Dblpbexgdag}

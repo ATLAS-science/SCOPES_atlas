@@ -1,0 +1,16 @@
+# SCOPES 2005 (9th SCOPES), held on its own
+# source: the ACM record (DOI 10.1145/1140389) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Language Support for Interoperable Messaging in Sensor Networks | Kevin K. Chang {Kevin K. Chang Dblphcxgdcj}; David Gay {David Gay Dblpjixdjib}
+Performance Guarantees by Simulation of Process Networks | Marco Bekooij {Marco Bekooij Dblpihxdhid}; Jef L. van Meerbergen {Jef L. van Meerbergen Dblpbjxeeeg}; Sonali Parma {Sonali Parma Dblpbaxdchi}
+A Real-Time Garbage Collection Framework for Embedded Systems | Wei Fu {Wei Fu Dblpcgxeehc}; Carl Hauser {Carl Hauser Dblphxcarlhhauser}
+A Software-only Compression System for Trading-off Performance and Code Size | Karine Heydemann {Karine Heydemann Dblpbcxcjg}; François Bodin {François Bodin Dblpgcxbbgg}; Henri-Pierre Charles {Henri-Pierre Charles Dblpijxdafb}
+Software Synthesis from the Dataflow Interchange Format | Chia-Jui Hsu {Chia-Jui Hsu Dblpbgxggbf}; Shuvra S. Bhattacharyya {Shuvra S. Bhattacharyya Dblpbxshuvrasbhattacharyya}
+Generic Software Pipelining at the Assembly Level | Daniel Kästner {Daniel Kästner Dblpjaxhhb}; Markus Pister {Markus Pister Dblpbgxchdyc}
+The Bit-reversal SDRAM Address Mapping | Jun Shao {Jun Shao Dblpajxfeec}; Brian T. Davis {Brian T. Davis Dblpaixgaaj}
+Global Memory Optimisation for Embedded Systems Allowed by Code Duplication | Martin Palkovic {Martin Palkovic Dblpgexdcdd}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}; Francky Catthoor {Francky Catthoor Dblpgbxddac}
+Combining Compiler and Operating System Support for Energy Efficient I/O on Embedded Platforms | Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Balasubramanian Seshasayee {Balasubramanian Seshasayee Dblpdixehfj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+DSP Address Optimization Using Evolutionary Algorithms | Sean Leventhal {Sean Leventhal Dblpfdxebj}; Lin Yuan {Lin Yuan Dblpidxgahb}; Neal K. Bambha {Neal K. Bambha Dblpiaxihh}; Shuvra S. Bhattacharyya {Shuvra S. Bhattacharyya Dblpbxshuvrasbhattacharyya}; Gang Qu {Gang Qu Dblpaexdbda}
+MTP: A Petri Net-Based Framework for the Analysis and Transformation of SystemC Designs | Nick Savoiu {Nick Savoiu Dblpsxnicolaesavoiu}
+Power Optimization for the MLCA Using Dynamic Voltage Scaling | Ivan Matosevic {Ivan Matosevic Dblphgxfhi}; Tarek S. Abdelrahman {Tarek S. Abdelrahman Dblpaxtareksabdelrahman}; Faraydon Karim {Faraydon Karim Dblphgxedei}; Alain Mellan {Alain Mellan Dblpggxhae}
